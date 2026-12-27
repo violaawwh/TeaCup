@@ -1,5 +1,7 @@
 # TeaCup · 互动占卜茶杯
 
+[English guide](README.en.md) · [Download English installer](https://github.com/violaawwh/TeaCup/raw/main/TeaCup-EN.zip)
+
 长按圆屏注入虚拟茶水，轻摇、倒扣、翻回，等星星聚成签文图案。水面由开发板独立绘制，离线也能玩。
 
 **[下载完整安装包](https://github.com/violaawwh/TeaCup/raw/main/TeaCup.zip)** · 包含安装脚本、PlatformIO 源码和两个 STL。已拿到含 install.py 的文件夹就不用重复下载。
